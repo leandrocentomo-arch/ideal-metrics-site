@@ -34,6 +34,9 @@ CSS = """<style id="home-leve-css">
 }
 body.home-leve .qc-abre-texto>.qc-chega{margin-top:28px;min-height:0}
 body.home-leve .qc-chega>.qc-contato{margin-top:0}
+body.home-leve .qc-logo-liso{position:relative;display:inline-block;margin:0 0 48px}
+body.home-leve .qc-logo-liso .qc-abre-logo{margin:0}
+@media (max-width:880px){ body.home-leve .qc-logo-liso{margin-bottom:30px} }
 body.home-leve .qc-abre{padding-bottom:clamp(72px,9vw,128px)}
 /* os cinco botoes da coluna (Todos os servicos, Home completa, Painel de normas, WhatsApp, E-mail) com a MESMA largura e o mesmo vao */
 body.home-leve .qc-botoes{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
@@ -78,6 +81,13 @@ def main():
     t, n1 = re.subn(r'\s*<p class="qc-lead" id="qcLead".*?</p>', '', t, count=1, flags=re.S)
     t, n2 = re.subn(r'\s*<p class="qc-lead-sub" id="qcLeadSub">.*?</p>', '', t, count=1, flags=re.S)
     assert n1 == 1 and n2 == 1, 'frases da coluna'
+
+    # 4c) 01/12/2026, Leandro: «eu queria colocar o logo inteiro aqui, porque o logo esta com trama; pra nao ficar esquisito
+    #     nessa primeira pagina, eu gostaria que o logo fosse inteiro». Na leve o logo da Frentes e o SVG liso, sem o motor
+    #     da trama: sai o data-lum e a camada do passaro (o SVG ja traz o passaro); a classe muda para o motor nao ligar.
+    t, n3 = re.subn(r'<span class="qc-logo-trama" data-lum="[^"]*">(<img class="qc-abre-logo"[^>]*>)<img class="qc-logo-passaro"[^>]*>',
+                    r'<span class="qc-logo-liso">\1', t, count=1)
+    assert n3 == 1, 'logo da Frentes'
 
     # 5) titulo e bloco seo: os da home (o seo.py refaz o bloco)
     t = re.sub(r'<title>.*?</title>', '<title>Ideal Metrics</title>', t, count=1, flags=re.S)
