@@ -26,7 +26,9 @@ CSS = """<style id="home-leve-css">
 /* home leve (gerado por _ferramentas/home_leve.py): a secao Frentes sem a grade setor x norma */
 @media (min-width:881px){
   body.home-leve .qc-abre-linha{flex-wrap:nowrap;gap:0 56px}
-  body.home-leve .qc-abre-linha>.qc-busca{flex:0 1 40%;width:auto;min-width:0;margin-right:0}
+  /* !important: o js/busca.js poe width e flex-basis inline (estica a busca ate a coluna do texto); lado a lado, isso
+     empurrava o texto a cada redimensionar ate espreme-lo na borda (01/12/2026, captura do Leandro) */
+  body.home-leve .qc-abre-linha>.qc-busca{flex:0 0 40% !important;width:40% !important;max-width:40%;min-width:0;margin-right:0}
   body.home-leve .qc-abre-linha>.qc-abre-texto{order:2;flex:1 1 0;min-width:0;margin:6px 0 0}
   body.home-leve .qc-abre-linha>.qc-abre-cauda{display:none}
 }
