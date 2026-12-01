@@ -431,11 +431,11 @@ def main():
         assert a > 0 and b > a, pg
         s = s[:a] + miolo(i, pg, normas) + s[b:]
         gravar(pg, liga_css(s))
-    s = ler('index.html')
+    s = ler('home-completa.html')   # 01/12/2026: a home de sempre e a home-completa.html; a index.html (home leve) sai dela pelo home_leve.py
     s = liga_css(s)
     s = poe_filtro(s, '<p class="st-lead">Atendemos os mais diversos segmentos produtivos.</p>', True, filtro=False)
     s = poe_relacao(s)
-    gravar('index.html', s)
+    gravar('home-completa.html', s)
     s = ler('servicos.html')
     s = liga_css(s)
     # 18/10/2026: o filtro saiu tambem de Todos os servicos («nao quero este filtro tambem»; o Guia da gaveta ja faz o

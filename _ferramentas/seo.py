@@ -21,6 +21,7 @@ DESCRICOES = {
     'servicos.html': 'Todos os serviços da Ideal Metrics: implantação de normas ISO, padrões de mercado, gestão de carbono, ESG, segurança de alimentos, NRs, inspeções e estudos e pesquisa aplicada.',
     'contato.html': 'Contato com a equipe técnica da Ideal Metrics: e-mail info@idealmetrics.org e WhatsApp. Consultoria em normas ISO, gestão de carbono e inspeções da qualidade.',
     'norma-iso-9001.html': 'Consultoria para implantação da ISO 9001:2026: sistema de gestão da qualidade, do diagnóstico à preparação para a certificação. Equipe em atuação desde 1998.',
+    'home-completa.html': 'Home completa da Ideal Metrics: normas e padrões por setor, guia por setor, tema e norma, diferenciais e o mapa de conhecimento da consultoria.',
     'norma-iso-14001.html': 'Consultoria para implantação da NBR ISO 14001:2026: sistema de gestão ambiental, do diagnóstico à preparação para a certificação. Equipe em atuação desde 1998.',
     'norma-iso-27001.html': 'Consultoria para implantação da NBR ISO/IEC 27001:2022: gestão da segurança da informação, riscos, Declaração de Aplicabilidade, Anexo A e LGPD no mesmo sistema.',
     'norma-iso-37301.html': 'Consultoria para implantação da NBR ISO 37301:2021: sistema de gestão de compliance, obrigações, riscos, canal de preocupações e programa de integridade.',

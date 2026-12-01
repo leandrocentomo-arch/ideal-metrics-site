@@ -18,7 +18,7 @@ FIM_CSS = '/* ===== fim CONHECIMENTO ===== */'
 
 
 def no_site(css, secao, js, motor=''):
-    p = SITE + 'index.html'
+    p = SITE + 'home-completa.html'   # 01/12/2026: a home de sempre e a home-completa.html; a index.html (home leve) sai dela pelo home_leve.py
     raw = open(p, 'rb').read()
     crlf, lf = raw.count(b'\r\n'), raw.count(b'\n')
     assert crlf in (0, lf), 'fim de linha misturado'

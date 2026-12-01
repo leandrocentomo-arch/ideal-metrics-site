@@ -167,7 +167,7 @@ TROCAS = [
 
 
 def main():
-    p = os.path.join(SITE, 'index.html')
+    p = os.path.join(SITE, 'home-completa.html')   # 01/12/2026: a home de sempre e a home-completa.html; a index.html (home leve) sai dela pelo home_leve.py
     raw = open(p, 'rb').read(); crlf = b'\r\n' in raw
     t = raw.decode('utf-8').replace('\r\n', '\n')
     i, j = t.index('<!-- foco -->'), t.index('<!-- fim foco -->')
