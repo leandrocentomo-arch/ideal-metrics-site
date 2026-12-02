@@ -20,7 +20,7 @@
 <link rel="icon" href="favicon.svg?v=11102026b" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png?v=11102026b" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=11102026b">
-<meta name="description" content="Home completa da Ideal Metrics: normas e padrões por setor, guia por setor, tema e norma, diferenciais e o mapa de conhecimento da consultoria.">>>>>>>>>>>>>>>>
+<meta name="description" content="Home completa da Ideal Metrics: normas e padrões por setor, guia por setor, tema e norma, diferenciais e o mapa de conhecimento da consultoria.">>>>>>>>>>>>>>>>>
 <link href="css/fontes.css?v=1" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -540,6 +540,10 @@ body>*{position:relative;z-index:1}
   height:100%;
   object-fit:cover;
 }
+/* 02/12/2026: o botao «Sobre a Ideal Metrics» igual ao da home leve: a esquerda, alinhado ao texto da 1a coluna, com o efeito
+   de letreiro de aeroporto (.js-scramble) no lugar da placa branca que subia */
+.df-cta-caixa{grid-column:1 / span 4 !important}
+.df-cta{padding:25px 46px}
 .df-mono{
   margin:24px 0 0;
   font-family:var(--mono);
@@ -2556,6 +2560,10 @@ body>*{position:relative;z-index:1}
 .nt-midia.gl-on .nt-layer{visibility:hidden}
 /* 11/10/2026: grade-guia por toda a pagina. Estas secoes pintavam o creme do body por cima dela. */
 .qc-sec,.dm-sec,.ar-sec,.pr-sec,.df-secao{background:transparent}
+
+/* 02/12/2026, Leandro: «em todas as paginas quero que crie um espaco maior entre o fim do conteudo e o inicio do rodape».
+   O Painel de normas fica de fora (rodape compacto e altura da tela fixa, regra de 27/10/2026). */
+body:not(.pn-pagina) .ft-root{margin-top:clamp(80px,9vw,144px)}
 </style>
 
 
@@ -3798,10 +3806,7 @@ body>*{position:relative;z-index:1}
       </div>
     </article>
     <div class="df-cta-caixa">
-      <a class="df-cta" href="sobre.html">
-        <span class="df-cta-base">Sobre a Ideal Metrics</span>
-        <span class="df-cta-hover" aria-hidden="true">Sobre a Ideal Metrics</span>
-      </a>
+      <a class="df-cta js-scramble" href="sobre.html">Sobre a Ideal Metrics</a>
     </div>
   </div>
 </section>

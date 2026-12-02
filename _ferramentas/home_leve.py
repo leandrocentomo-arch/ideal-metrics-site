@@ -110,7 +110,7 @@ def main():
     assert n3 == 1, 'logo da Frentes'
 
     # 4d) 02/12/2026: o botao «Sobre a Ideal Metrics» com o efeito de letreiro de aeroporto (texto direto no <a>, com .js-scramble)
-    t, n4 = re.subn(r'<a class="df-cta" href="sobre\.html">.*?</a>', '<a class="df-cta js-scramble" href="sobre.html">Sobre a Ideal Metrics</a>', t, count=1, flags=re.S)
+    t, n4 = re.subn(r'<a class="df-cta[^"]*" href="sobre\.html">.*?</a>', '<a class="df-cta js-scramble" href="sobre.html">Sobre a Ideal Metrics</a>', t, count=1, flags=re.S)
     assert n4 == 1, 'botao Sobre a Ideal Metrics'
 
     # 5) titulo e bloco seo: os da home (o seo.py refaz o bloco)
