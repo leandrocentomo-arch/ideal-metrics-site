@@ -39,13 +39,19 @@ body.home-leve .qc-logo-liso .qc-abre-logo{margin:0}
 @media (max-width:880px){ body.home-leve .qc-logo-liso{margin-bottom:30px} }
 /* 02/12/2026, Leandro, na secao Diferenciais: «aqui ficou um espaco muito grande, ajuste, sugira uma configuracao melhor».
    Na leve os tres blocos ficam ALINHADOS no topo (sem os degraus de 16 a 24vh e sem o parallax) e os vaos encurtam:
-   titulo a 44 px do rotulo, blocos a 48 px do titulo, 24 px do numero ao nome, botao a 56 px. A completa segue em degraus. */
+   titulo a 44 px do rotulo, blocos a 48 px do titulo, 24 px do numero ao nome. A completa segue com os degraus grandes. */
+/* «nao gostei do efeito [do botao]… deixe no efeito de letreiro de aeroporto»: sai a placa branca que subia no hover; o
+   texto embaralha e se recompoe (.js-scramble, js/barra.js), como «Contato» e «Todos os servicos» */
+body.home-leve .df-cta{padding:25px 46px}
 @media (min-width:881px){
   body.home-leve .df-grade-titulo{margin-top:44px}
   body.home-leve .df-projetos{margin-top:48px;row-gap:0;padding-bottom:0}
   body.home-leve .df-col{padding-bottom:0}
-  body.home-leve .df-bloco{margin-top:24px;transform:none}
-  body.home-leve .df-cta-caixa{margin-top:56px}
+  /* «deixe a do meio mais alta, como estava antes»: o degrau volta, curto. A do meio fica no topo (24 px) e as dos lados
+     descem a mesma diferenca de antes (6vh e 8vh, que sao 22vh e 24vh menos os 16vh da do meio) */
+  body.home-leve .df-bloco{margin-top:calc(24px + var(--df-desloc,16vh) - 16vh);transform:none}
+  /* «o botao: um pouco mais para baixo, e do lado esquerdo, nao no meio» */
+  body.home-leve .df-cta-caixa{grid-column:1 / span 4;margin-top:96px}
   body.home-leve .df-secao{padding-bottom:72px}
 }
 body.home-leve .qc-abre{padding-bottom:clamp(72px,9vw,128px)}
@@ -99,6 +105,10 @@ def main():
     t, n3 = re.subn(r'<span class="qc-logo-trama" data-lum="[^"]*">(<img class="qc-abre-logo"[^>]*>)<img class="qc-logo-passaro"[^>]*>',
                     r'<span class="qc-logo-liso">\1', t, count=1)
     assert n3 == 1, 'logo da Frentes'
+
+    # 4d) 02/12/2026: o botao «Sobre a Ideal Metrics» com o efeito de letreiro de aeroporto (texto direto no <a>, com .js-scramble)
+    t, n4 = re.subn(r'<a class="df-cta" href="sobre\.html">.*?</a>', '<a class="df-cta js-scramble" href="sobre.html">Sobre a Ideal Metrics</a>', t, count=1, flags=re.S)
+    assert n4 == 1, 'botao Sobre a Ideal Metrics'
 
     # 5) titulo e bloco seo: os da home (o seo.py refaz o bloco)
     t = re.sub(r'<title>.*?</title>', '<title>Ideal Metrics</title>', t, count=1, flags=re.S)
