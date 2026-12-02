@@ -20,7 +20,7 @@
 <link rel="icon" href="favicon.svg?v=11102026b" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png?v=11102026b" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=11102026b">
-<meta name="description" content="Home completa da Ideal Metrics: normas e padrões por setor, guia por setor, tema e norma, diferenciais e o mapa de conhecimento da consultoria.">>>>>>>>>>>>
+<meta name="description" content="Home completa da Ideal Metrics: normas e padrões por setor, guia por setor, tema e norma, diferenciais e o mapa de conhecimento da consultoria.">>>>>>>>>>>>>
 <link href="css/fontes.css?v=1" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -539,6 +539,12 @@ body>*{position:relative;z-index:1}
   width:100%;
   height:100%;
   object-fit:cover;
+}
+/* 02/12/2026, Leandro: «pode deixar o card do meio um pouco maior»: o card do meio (Gestao estrategica) usa o vao da direita
+   da coluna (65 -> 15 px, a foto fica ~50 px mais larga) e a foto em 4:3; nas duas homes */
+@media (min-width:881px){
+  .df-col--maior{padding-right:15px}
+  .df-col--maior .df-quadro{aspect-ratio:4/3}
 }
 .df-mono{
   margin:24px 0 0;
@@ -3771,7 +3777,7 @@ body>*{position:relative;z-index:1}
         <p class="df-mono">Equipe em atuação desde 1998 na preparação de organizações de diversos setores para normas e padrões de mercado, do diagnóstico ao certificado.</p>
       </div>
     </article>
-    <article class="df-col" style="--df-desloc:16vh">
+    <article class="df-col df-col--maior" style="--df-desloc:16vh">
       <header class="df-cab">
         <span class="df-num">02</span>
         <span class="df-cat">Gestão</span>
@@ -3779,7 +3785,7 @@ body>*{position:relative;z-index:1}
       <div class="df-bloco">
         <h3 class="df-nome">Gestão estratégica</h3>
         <div class="df-quadro">
-          <img class="df-foto" src="img/diferenciais-01-bayer-df.webp?v=19102026" data-lum="img/diferenciais-01-lum-df.webp?v=19102026" data-tom='{"brilhoTom":0.32,"gama":1.02,"ctr":1.6,"escuro":0.2,"limiar":-0.04,"veu":0,"cores":["#153351","#183858","#6792BD","#FAF9F5"]}' alt="Consultores revisando um fluxograma de processo em um galpão de produção" loading="lazy">
+          <img class="df-foto" src="img/qualidade-02-bayer-st.webp?v=19102026b" data-lum="img/qualidade-02-lum-st.webp?v=19102026b" alt="Equipe reunida em torno de uma mesa de trabalho, com notebook e documentos" loading="lazy">
         </div>
         <p class="df-mono">Processos construídos a partir das especificidades de cada organização, para atender a requisitos normativos, exigências legais e expectativas de clientes e partes interessadas.</p>
       </div>
