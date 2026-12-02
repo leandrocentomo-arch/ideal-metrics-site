@@ -49,7 +49,10 @@ body.home-leve .df-cta{padding:25px 46px}
   body.home-leve .df-col{padding-bottom:0}
   /* «deixe a do meio mais alta, como estava antes»: o degrau volta, curto. A do meio fica no topo (24 px) e as dos lados
      descem a mesma diferenca de antes (6vh e 8vh, que sao 22vh e 24vh menos os 16vh da do meio) */
-  body.home-leve .df-bloco{margin-top:calc(24px + var(--df-desloc,16vh) - 16vh);transform:none}
+  /* 02/12/2026 (2): «a localizacao do card do meio tem que ser mais pra cima do que os outros, uns 30% mais pra cima»: o do
+     meio no topo e os dois dos lados descem 22% da largura da coluna mais 40 px (cerca de 30% da altura do card, de 1.280 a 1.920 px), iguais entre si */
+  body.home-leve .df-bloco{margin-top:calc(24px + 22% + 40px);transform:none}
+  body.home-leve .df-col:nth-of-type(2) .df-bloco{margin-top:24px}
   /* «o botao: um pouco mais para baixo, e do lado esquerdo, nao no meio» */
   body.home-leve .df-cta-caixa{grid-column:1 / span 4;margin-top:96px}
   body.home-leve .df-secao{padding-bottom:72px}
