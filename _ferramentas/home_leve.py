@@ -37,6 +37,17 @@ body.home-leve .qc-chega>.qc-contato{margin-top:0}
 body.home-leve .qc-logo-liso{position:relative;display:inline-block;margin:0 0 48px}
 body.home-leve .qc-logo-liso .qc-abre-logo{margin:0}
 @media (max-width:880px){ body.home-leve .qc-logo-liso{margin-bottom:30px} }
+/* 02/12/2026, Leandro, na secao Diferenciais: «aqui ficou um espaco muito grande, ajuste, sugira uma configuracao melhor».
+   Na leve os tres blocos ficam ALINHADOS no topo (sem os degraus de 16 a 24vh e sem o parallax) e os vaos encurtam:
+   titulo a 44 px do rotulo, blocos a 48 px do titulo, 24 px do numero ao nome, botao a 56 px. A completa segue em degraus. */
+@media (min-width:881px){
+  body.home-leve .df-grade-titulo{margin-top:44px}
+  body.home-leve .df-projetos{margin-top:48px;row-gap:0;padding-bottom:0}
+  body.home-leve .df-col{padding-bottom:0}
+  body.home-leve .df-bloco{margin-top:24px;transform:none}
+  body.home-leve .df-cta-caixa{margin-top:56px}
+  body.home-leve .df-secao{padding-bottom:72px}
+}
 body.home-leve .qc-abre{padding-bottom:clamp(72px,9vw,128px)}
 /* os cinco botoes da coluna (Todos os servicos, Home completa, Painel de normas, WhatsApp, E-mail) com a MESMA largura e o mesmo vao */
 body.home-leve .qc-botoes{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
