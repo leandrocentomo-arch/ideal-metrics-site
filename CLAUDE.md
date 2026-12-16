@@ -265,6 +265,13 @@ Regra da casa: o que o Leandro corrige numa página vira padrão do site inteiro
 - **Foto sem logo da Ideal Metrics (12/10/2026):** não colar nem estampar o logo em foto de pessoa ou uniforme. Na casa de Facilities, o logo colado no colete pareceu falso e a versão estampada (com luz, dobra e véu, pelo `Ideal Metrics/_marca/estampar-logo-no-colete.py`) ficou «pior ainda»; a foto voltou a ser a limpa, `_tingir-fotos/FOTOS/Mulher com prancheta.jpg`. Não propor de novo.
 - ODS da ONU: ícones oficiais em português, sem alteração, com clique que abre meta e indicador, e o aviso de uso da ONU.
 
+### Cor secundária: o laranja (16/12/2026)
+- Leandro: «quero que inclua este laranja como uma cor secundária, coloque os detalhes nesta cor onde for cabível»; referência: o app Spirit («acho que ficou bem utilizado»). É o laranja da «Grade setor e norma deitada» do Spirit visual.
+- **Onde mora:** `css/laranja.css` (`?v=`), um arquivo só, ÚLTIMO `<link>` do `<head>` de todas as páginas, inclusive as duas homes e o roteiro SEDEX/SMETA. Página nova leva o link. Para desfazer, tirar o link.
+- **Cores:** `--lr #F0651F` (preenchimento: tracinho, seta, marcador, cursor, linha); `--lr-tx #C24A12` (texto pequeno sobre o creme, contraste 4,66; nunca usar o `#F0651F` em texto pequeno, que dá 3,03); `--lr-2 #D5551A` e `--lr-3 #AF4412` (frente e lado de bloco 3D); `--lr-sv #FBE3D5` (fundo suave, seleção de texto).
+- **Só em detalhe:** índices e números em mono (`[ 01 ]`, `[ IM.1 ]`), tracinhos, setas, glifo das etiquetas e dos botões, «+» das sanfonas, marcador de lista, cursor e «>» da busca, item sob o mouse, aba ativa e foco, botão cheio no hover, linha e coluna acesas da grade setor × norma, linha tracejada «Inteligência» do mapa (era vermelha). O azul continua a cor principal: título, texto corrido, número grande, foto tingida, rodapé e botão cheio em repouso.
+- **Painel de normas:** só a moldura (número da aba, estágio atual, glifos, referência da linha aberta). Mapas e barras seguem nos azuis, porque ali a cor é dado.
+
 ### Layout
 - **Espaço antes do rodapé (02/12/2026, «em todas as páginas quero que crie um espaço maior entre o fim do conteúdo e o início do rodapé»):** `body:not(.pn-pagina) .ft-root{margin-top:clamp(80px,9vw,144px)}` no fim do `css/style.css` (v133) e no estilo da home completa; 130 px numa tela de 1.440. O Painel de normas fica fora (rodapé compacto).
 - **Card:** solto, nunca colado no vizinho nem separado por fio; borda fina própria `rgba(20,48,76,.14)`, canto de 3 px, vão de 8 px na grade. Classes que seguem: `.ifc-cel`, `.pos-card`, `.numbered-item`, `.cl-cel` da home. O acordeão de serviços e a malha de notícias da home não são cards.

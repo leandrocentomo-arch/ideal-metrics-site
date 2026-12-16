@@ -1,0 +1,55 @@
+/* LARANJA, A COR SECUNDARIA DO SITE (16/12/2026). Leandro: «quero que inclua este laranja como uma cor secundaria, coloque
+   os detalhes nesta cor onde for cabivel»; referencia dele: o app Spirit («acho que ficou bem utilizado»).
+   O azul continua a cor principal: titulo, texto corrido, fotos tingidas, rodape e botao cheio. O laranja entra so em DETALHE:
+     --lr     #F0651F  preenchimento: tracinho, seta, marcador, cursor, linha (nunca texto pequeno: 3 para 1 sobre o creme)
+     --lr-tx  #C24A12  texto pequeno sobre o creme: indice, numero, rotulo mono, link em hover (4,66 para 1; o minimo de leitura e 4,5)
+     --lr-2   #D5551A  frente do bloco 3D · --lr-3 #AF4412 lado do bloco 3D, em sombra
+     --lr-sv  #FBE3D5  fundo suave: selo, selecao de texto
+   Arquivo unico, ultimo <link> do <head> de todas as paginas: para desfazer, tirar o link. O «html» na frente dos seletores
+   ganha do CSS que o js/gaveta.js injeta depois. */
+:root{--lr:#F0651F;--lr-tx:#C24A12;--lr-2:#D5551A;--lr-3:#AF4412;--lr-sv:#FBE3D5;--im-vermelho:#F0651F}
+::selection{background:var(--lr-sv);color:#14304C}
+
+/* ---- indices e numeros em mono */
+html .sh-indice,html .gs-num,html .df-num,html .mp-n,html .pos-num,html .carb-cat-num,html .carb-scope-tag,html .carb-flow-num,
+html .rot-num,html .ifc-cel .ifc-rot,html .hx-idx{color:var(--lr-tx)}
+html .qc-rotulo>span:last-child,html .df-rotulo>span:last-child,html .nl-rotulo>span:last-child,html .mp-rotulo>span:last-child,
+html .qc-mat-topo>span:last-child,html .ar-rotulo .ar-idx{color:var(--lr-tx)}
+html .ifc-svg-n{fill:var(--lr-tx)}
+
+/* ---- tracinhos e marcadores */
+html .sh-col .sh-conteudo .sh-acento,html .mega-traco,html .carb-cat li::before{background:var(--lr)}
+html .sh-tira .sh-acento{background:var(--lr) !important}
+html .content ul li::before{border-color:var(--lr)}
+html .rot-kicker{border-color:var(--lr)}
+
+/* ---- setas, sinais e o cursor da busca */
+html .sh-tira--flow .sh-seta,html .sh-cta svg,html .qc-todos-ic,html .sh-aba svg,html .gaveta-aba svg,html .sn-aba svg,html .qc-mat-aba svg{fill:var(--lr)}
+html .sv-plus line,html .sv-more svg path,html .ar-painel svg path,html .ar-painel svg line,html .mp-seta path{stroke:var(--lr)}
+html .faq-item summary::after,html .qc-busca-caixa::before,html .qc-busca-caixa.foco::before{color:var(--lr)}
+html .qc-busca-caixa .qc-caret{background:var(--lr)}
+
+html .sh-pontos button[aria-current=true]::before{background:var(--lr);border-color:var(--lr)}
+
+/* ---- passar o mouse, item ativo e foco */
+html .mega-menu-col a:hover,html .breadcrumb a:hover,html .secnav a:hover,html .secnav a.active,html .norm-list a:hover,
+html .content a:not([class]):hover,html .faq-item summary:hover,html .sv-item-title:hover,html .gaveta-fecha:hover,
+html .ts-div-item:hover .ts-div-ir,html .mp-lista a:hover,html a.blog-card:hover h3{color:var(--lr-tx)}
+html .secnav a.active{border-color:var(--lr)}
+html .df-cta:hover,html .df-cta:focus-visible{background:var(--lr-tx);border-color:var(--lr-tx)}
+html .qc-mat.hov .q.on,html .qc-mat.hov .q.t.on{fill:var(--lr)}
+html .qc-mat .co.on text,html .qc-mat .li.on .rs{fill:var(--lr-tx)}
+html .ln-svg .ln-ramal:hover .ln-linha{stroke:var(--lr)}
+html a:focus-visible,html button:focus-visible,html summary:focus-visible{outline-color:var(--lr)}
+
+/* ---- Painel de normas: so a moldura (numero da aba, estagio atual, icone). Mapas e barras seguem nos azuis do dado */
+html .pn-abas button .m{color:var(--lr-tx)}
+html:not([data-tema=noite]) .pn-abas button[aria-selected=true] .m{color:#FFB48A}   /* a aba escolhida e placa escura: laranja claro para ler */
+html .pn-trilha div.on{border-color:var(--lr)}
+html .pn-puxa .losangos,html .pn-menu-puxa svg{fill:var(--lr)}
+html .pn-foco .md-item.sel .ref,html .pn-foco .pn-item.sel .ref{color:var(--lr-tx)}
+html[data-tema=noite] .pn-abas button:not([aria-selected=true]) .m,html[data-tema=noite] .pn-foco .md-item.sel .ref,
+html[data-tema=noite] .pn-foco .pn-item.sel .ref{color:#FF8E54}
+
+/* ---- colunas presas com numero grande: o numero fica no azul, o rotulo mono embaixo dele no laranja */
+html .ts-aside .ts-rot,html .sticky-label{color:var(--lr-tx)}
